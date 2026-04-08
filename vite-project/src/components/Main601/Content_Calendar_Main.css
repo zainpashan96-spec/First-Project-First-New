@@ -1,0 +1,31 @@
+.content {
+  width: calc(100% - 260px);
+  height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  top: 80px;
+  left: 260px;
+  overflow-y: auto;
+  background-color: #0a0e27f2;
+}
+.content_section_header {
+  margin-left: 20px;
+  text-align: left;
+  align-self: flex-start;
+  padding: 24px;
+}
+.content_calendar {
+  width: 92%;
+  height: 132px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(0, 217, 255, 0.2);
+  border-radius: 10px;
+}
+.content_calendar p {
+  color: #8892b0;
+  font-size: 1rem;
+}

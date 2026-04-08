@@ -1,0 +1,131 @@
+.main {
+  width: calc(100% - 260px);
+  height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  top: 80px;
+  left: 260px;
+  background: linear-gradient(135deg, #0a0e27 0%, #151935 100%);
+  /* background-color: #0a0e27f2; */
+  box-sizing: border-box;
+}
+.video_editor_container {
+  width: 92%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  border: 2px solid rgba(0, 217, 255, 0.2);
+  padding: 20px;
+  border-radius: 6px;
+  margin-bottom: 50px;
+}
+.video_editor {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #000000;
+  border-radius: 6px;
+}
+.range_container {
+  width: 100%;
+  display: flex;
+  background-color: #0a0e27ee;
+  padding: 24px;
+  border-radius: 6px;
+}
+.video_editor_icon {
+  font-size: 2rem;
+}
+.video_section_header {
+  display: flex;
+  flex-direction: column;
+  align-self: flex-start;
+  padding: 24px;
+  margin-left: 20px;
+  text-align: left;
+}
+.timeline_main_container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid rgba(0, 217, 255, 0.2);
+  padding: 24px;
+  border-radius: 6px;
+}
+.timeline_container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.timeline_box {
+  width: 100%;
+  background-color: #0a0e2799;
+  padding: 24px;
+  border-radius: 10px;
+}
+.timeline_box_btns {
+  display: flex;
+  gap: 10px;
+}
+.timeline_item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  padding: 8px;
+  color: #0a0e27;
+  border-radius: 10px;
+  background-color: #00d9ff;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.timeline_heading {
+  font-size: 1.5rem;
+  align-self: flex-start;
+}
+.voice_narration_container {
+  padding: 24px 10px;
+  color: #0a0e27;
+  background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.music_container {
+  padding: 24px;
+  color: #0a0e27;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.button_container {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-start;
+}
+.video_editing_btn {
+  display: flex;
+  align-items: center;
+  padding: 24px;
+  border-radius: 10px;
+  border: 3px solid #00d9ff;
+  gap: 10px;
+  background-color: #0a0e2799;
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+.video_editing_btn p {
+  color: #00d9ff;
+}
+.primary_btn {
+  color: #0a0e27;
+  background-color: #00d9ff;
+}

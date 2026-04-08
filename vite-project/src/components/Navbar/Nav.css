@@ -1,0 +1,36 @@
+.navbar {
+  width: calc(100% - 260px);
+  height: 80px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 260px;
+  z-index: 100;
+  padding: 20px;
+  background-color: #0a0e27f2;
+  color: #e0e6ed;
+  border-bottom: 3px solid rgba(0, 217, 255, 0.2);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.img_container {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  border: 2px solid #e0e6ed;
+}
+
+.img_container i {
+  color: wheat;
+}
